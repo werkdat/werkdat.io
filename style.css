@@ -1,4 +1,4 @@
-/* werkdat.io. Zelfde stijl als werkdat.nl (site/stijl.css): zie CLAUDE.md. Kleuren uit Vincents Zed-thema "Gruvbox Zwart", één accent.
+/* werkdat.io. Zelfde stijl als werkdat.nl (site/stijl.css), met geel als accent: zie CLAUDE.md. Kleuren uit Vincents Zed-thema "Gruvbox Zwart", één accent.
    Bladspiegel: één kolom van 40rem, gecentreerd. Eén pagina, kaarten onder elkaar. */
 
 @font-face {
@@ -20,7 +20,7 @@
   --zacht: #998b78;
   --lijn: #4a433e;
   --rand: #7c6f64;
-  --accent: #ff8934;
+  --accent: #f9bd2f;
   --mono: "Liberation Mono", ui-monospace, monospace;
   --marge: 1.5rem;
   color-scheme: dark;
@@ -38,9 +38,9 @@ body {
 }
 
 a { color: var(--accent); text-underline-offset: 0.2em; }
-a:hover { color: #fe8019; }
+a:hover { color: #d79921; }
 a:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
-::selection { background: rgba(254, 128, 25, 0.24); }
+::selection { background: rgba(249, 189, 47, 0.24); }
 
 .label, .mono { font-family: var(--mono); }
 .label {
