@@ -42,8 +42,8 @@ a:hover { color: #d79921; }
 a:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
 ::selection { background: rgba(249, 189, 47, 0.24); }
 
-.label, .mono { font-family: var(--mono); }
-.label {
+.label, .mono, .inlog { font-family: var(--mono); }
+.label, .inlog {
   font-size: 0.8125rem;
   font-weight: 400;
   letter-spacing: 0.04em;
@@ -65,6 +65,22 @@ a:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
 .merk { font-weight: 700; font-size: 1.25rem; letter-spacing: -0.01em; color: var(--tekst); text-decoration: none; }
 .merk:hover { color: var(--tekst); }
 .stip { width: 1.1em; height: 1.1em; margin-right: 0.45em; vertical-align: -0.2em; }
+.inlog { margin-left: auto; text-decoration: none; }
+
+/* Inloggen: één veld, door naar het portaal van de organisatie */
+.inloggen label { display: block; margin-bottom: 0.5rem; }
+.veld { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.veld input, .veld button {
+  font: inherit;
+  color: var(--tekst);
+  border: 1px solid var(--rand);
+  border-radius: 0;
+  padding: 0.5rem 0.75rem;
+}
+.veld input { background: var(--vak); flex: 1 1 14rem; min-width: 0; }
+.veld button { background: none; color: var(--accent); font-family: var(--mono); font-size: 0.9375rem; cursor: pointer; }
+.veld input:focus-visible, .veld button:focus-visible { outline: 1px solid var(--accent); outline-offset: 2px; }
+.inloggen .klein { margin-top: 0.75rem; display: block; }
 
 /* Voorkant: het verhaal en de ondertekening */
 .intro { padding: 3.5rem 0 3rem; }

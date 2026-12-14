@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in · Werkdat</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#161514">
+<link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="kop">
+  <a class="merk" href="index.html"><img class="stip" src="logo.svg" alt="" width="22" height="22">Werkdat</a>
+  <span class="label">Small apps, plain files</span>
+  <a class="inlog" href="index.html">← Back</a>
+</header>
+
+<main>
+
+<section class="intro">
+  <h1>Log in.</h1>
+  <form class="inloggen" id="inloggen" action="index.html">
+    <label for="organisatie">Your organisation</label>
+    <div class="veld">
+      <input id="organisatie" name="organisatie" autocomplete="organization" autocapitalize="none" spellcheck="false" required pattern="[A-Za-z0-9\-]+" placeholder="as in your welcome mail">
+      <button type="submit">Go →</button>
+    </div>
+    <span class="klein">Each organisation has its own address: beheer.<em>organisation</em>.werkdat.io.</span>
+  </form>
+</section>
+
+</main>
+
+<footer>
+  <p class="label">Static HTML. No cookies, no tracking.</p>
+</footer>
+
+<script>
+document.getElementById("inloggen").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var naam = document.getElementById("organisatie").value.trim().toLowerCase();
+  if (/^[a-z0-9-]+$/.test(naam)) location.href = "https://beheer." + naam + ".werkdat.io/";
+});
+</script>
+
+</body>
+</html>
